@@ -1,0 +1,95 @@
+{
+ "models": [
+  {
+   "model": "RandomForest",
+   "accuracy": 0.9301333333333334,
+   "macro_f1": 0.9301464363455813,
+   "precision": 0.9302673046296273,
+   "recall": 0.9301333333333334,
+   "train_s": 0.521108865737915
+  },
+  {
+   "model": "GradientBoosting",
+   "accuracy": 0.9293333333333333,
+   "macro_f1": 0.9293388116880268,
+   "precision": 0.929400332942194,
+   "recall": 0.9293333333333333,
+   "train_s": 1.0899052619934082
+  },
+  {
+   "model": "Neural Network (scikit-learn MLP)",
+   "accuracy": 0.932,
+   "macro_f1": 0.9319692587292552,
+   "precision": 0.9320041895272924,
+   "recall": 0.932,
+   "train_s": 7.228496074676514
+  },
+  {
+   "model": "Ensemble (final)",
+   "accuracy": 0.932,
+   "macro_f1": 0.9319749934340719,
+   "precision": 0.9320457955536561,
+   "recall": 0.932,
+   "train_s": 8.839510202407837
+  }
+ ],
+ "classes": [
+  "Normal",
+  "DDoS",
+  "PortScan",
+  "BruteForce",
+  "Malware-C2"
+ ],
+ "confusion": [
+  [
+   685,
+   15,
+   13,
+   18,
+   19
+  ],
+  [
+   12,
+   708,
+   13,
+   6,
+   11
+  ],
+  [
+   11,
+   6,
+   707,
+   18,
+   8
+  ],
+  [
+   10,
+   14,
+   10,
+   701,
+   15
+  ],
+  [
+   13,
+   17,
+   9,
+   17,
+   694
+  ]
+ ],
+ "zero_day": {
+  "Unseen-SlowLoris": 1.0,
+  "Unseen-Exfiltration": 0.946
+ },
+ "anomaly_fp_rate": 0.012,
+ "phishing": {
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+ },
+ "n_features": 13,
+ "nn_backend": "scikit-learn MLP",
+ "trained_on": "synthetic CICIDS2017-style flows (replace with real data in Stage 2)",
+ "trained_at": "2026-12-08 00:54:46"
+}

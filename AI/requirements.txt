@@ -1,0 +1,14 @@
+# AI-Powered Intelligent Cybersecurity Threat Detection and Intrusion Prevention System
+# Group Member: Gajula Jayadeep (23B81A05E8)
+flask>=3.0
+scikit-learn>=1.3
+pandas>=2.0
+numpy>=1.24
+joblib>=1.3
+reportlab>=4.0
+
+# Optional features (uncomment only if needed):
+# tensorflow          # Use TensorFlow/Keras neural network instead of scikit-learn MLP
+# scapy               # Live packet capture (run with: sudo .venv/bin/python app.py --live)
+# pymysql             # MySQL storage (DB_TYPE=mysql)
+# pymongo             # MongoDB storage (DB_TYPE=mongodb)
